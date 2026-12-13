@@ -1,0 +1,15 @@
+wwwroot\images\banners\banner1.jpg
+wwwroot\images\banners\banner2.jpg
+wwwroot\images\products\adg-aquatic.jpg
+wwwroot\images\products\bright-crystle-sticker.jpg
+wwwroot\images\products\burberry-oddess.jpg
+wwwroot\images\products\cool-water-oceanic.jpg
+wwwroot\images\products\corolina-good-girl.jpg
+wwwroot\images\products\cr7-legend7.jpg
+wwwroot\images\products\creed-aventus.jpg
+wwwroot\images\products\gucci-flora-banner.jpg
+wwwroot\images\products\gucci-flora.jpg
+wwwroot\images\products\hugo-boss.jpg
+wwwroot\images\products\king-dtd.jpg
+wwwroot\images\products\lataffa-yaara.jpg
+wwwroot\images\products\versace-bright-crystle.jpg

@@ -1,0 +1,88 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>f769d62c-2f26-40bd-8b3b-b63fdccb71e7</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="obj\Debug\net10.0\.NETCoreApp,Version=v10.0.AssemblyAttributes.cs" />
+    <Compile Include="obj\Debug\net10.0\BramhaPerfume.API.AssemblyInfo.cs" />
+    <Compile Include="obj\Debug\net10.0\BramhaPerfume.API.GlobalUsings.g.cs" />
+    <Compile Include="obj\Debug\net10.0\BramhaPerfume.API.MvcApplicationPartsAssemblyInfo.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="obj\BramhaPerfume.API.csproj.nuget.dgspec.json" />
+    <Content Include="obj\Debug\net10.0\BramhaPerfume.API.csproj.FileListAbsolute.txt" />
+    <Content Include="obj\Debug\net10.0\BramhaPerfume.API.sourcelink.json" />
+    <Content Include="obj\Debug\net10.0\HotReload\browser-tools-key.private.json" />
+    <Content Include="obj\Debug\net10.0\HotReload\browser-tools-key.public.json" />
+    <Content Include="obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json" />
+    <Content Include="obj\Debug\net10.0\rbcswa.dswa.cache.json" />
+    <Content Include="obj\Debug\net10.0\rjsmcshtml.dswa.cache.json" />
+    <Content Include="obj\Debug\net10.0\rjsmrazor.dswa.cache.json" />
+    <Content Include="obj\Debug\net10.0\rpswa.dswa.cache.json" />
+    <Content Include="obj\Debug\net10.0\staticwebassets.build.endpoints.json" />
+    <Content Include="obj\Debug\net10.0\staticwebassets.build.json" />
+    <Content Include="obj\Debug\net10.0\staticwebassets.development.json" />
+    <Content Include="obj\project.assets.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.15" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.15" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.15">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.15">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.3" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.3.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Helpers\" />
+    <Folder Include="Middleware\" />
+    <Folder Include="obj\Debug\net10.0\staticwebassets\" />
+    <Folder Include="Services\" />
+    <Folder Include="wwwroot\images\categories\" />
+    <Folder Include="wwwroot\images\banners\" />
+    <Folder Include="wwwroot\images\products\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="obj\BramhaPerfume.API.csproj.nuget.g.props" />
+    <None Include="obj\BramhaPerfume.API.csproj.nuget.g.targets" />
+    <None Include="obj\Debug\net10.0\apphost.exe" />
+    <None Include="obj\Debug\net10.0\BramhaPe.F774A4EE.Up2Date" />
+    <None Include="obj\Debug\net10.0\BramhaPerfume.API.AssemblyInfoInputs.cache" />
+    <None Include="obj\Debug\net10.0\BramhaPerfume.API.assets.cache" />
+    <None Include="obj\Debug\net10.0\BramhaPerfume.API.csproj.AssemblyReference.cache" />
+    <None Include="obj\Debug\net10.0\BramhaPerfume.API.csproj.CoreCompileInputs.cache" />
+    <None Include="obj\Debug\net10.0\BramhaPerfume.API.dll" />
+    <None Include="obj\Debug\net10.0\BramhaPerfume.API.GeneratedMSBuildEditorConfig.editorconfig" />
+    <None Include="obj\Debug\net10.0\BramhaPerfume.API.genruntimeconfig.cache" />
+    <None Include="obj\Debug\net10.0\BramhaPerfume.API.MvcApplicationPartsAssemblyInfo.cache" />
+    <None Include="obj\Debug\net10.0\BramhaPerfume.API.pdb" />
+    <None Include="obj\Debug\net10.0\compressed\7e02p1ub4j-{0}-v1vy2to33n-v1vy2to33n.gz" />
+    <None Include="obj\Debug\net10.0\compressed\m0lqzl5nij-{0}-tchfgznwy8-tchfgznwy8.gz" />
+    <None Include="obj\Debug\net10.0\compressed\p1mf59oyxg-{0}-ysew0n4kjn-ysew0n4kjn.gz" />
+    <None Include="obj\Debug\net10.0\compressed\soouytrqhw-{0}-4s283dopao-4s283dopao.gz" />
+    <None Include="obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js" />
+    <None Include="obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js" />
+    <None Include="obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js" />
+    <None Include="obj\Debug\net10.0\refint\BramhaPerfume.API.dll" />
+    <None Include="obj\Debug\net10.0\ref\BramhaPerfume.API.dll" />
+    <None Include="obj\Debug\net10.0\scopedcss\scopedcss.cache" />
+    <None Include="obj\Debug\net10.0\staticwebassets.build.json.cache" />
+    <None Include="obj\Debug\net10.0\swae.build.ex.cache" />
+    <None Include="obj\project.nuget.cache" />
+  </ItemGroup>
+
+</Project>
